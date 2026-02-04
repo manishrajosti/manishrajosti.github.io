@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manish Raj Osti | AI/ML Engineer</title>
+    <meta name="description" content="Portfolio of Manish Raj Osti - AI/ML Engineer specializing in Computer Vision, NLP, and Scientific Machine Learning.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        slate: {
+                            850: '#1e293b',
+                            900: '#0f172a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar for a polished look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569; 
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-300 font-sans leading-relaxed selection:bg-blue-500 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-slate-900/90 backdrop-blur-sm border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-white font-bold text-xl tracking-tight">M.R. Osti</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#about" class="hover:text-white transition-colors px-3 py-2 rounded-md text-sm font-medium">About</a>
+                        <a href="#experience" class="hover:text-white transition-colors px-3 py-2 rounded-md text-sm font-medium">Experience</a>
+                        <a href="#projects" class="hover:text-white transition-colors px-3 py-2 rounded-md text-sm font-medium">Research</a>
+                        <a href="#skills" class="hover:text-white transition-colors px-3 py-2 rounded-md text-sm font-medium">Skills</a>
+                    </div>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="inline-flex items-center justify-center p-2 rounded-md text-slate-400 hover:text-white hover:bg-slate-800 focus:outline-none">
+                        <i data-lucide="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-slate-800" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#about" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">About</a>
+                <a href="#experience" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Experience</a>
+                <a href="#projects" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Research</a>
+                <a href="#skills" class="text-slate-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Skills</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-32 pb-20 sm:pt-40 sm:pb-24 lg:pb-32 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="lg:grid lg:grid-cols-12 lg:gap-8">
+            <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-8 lg:text-left">
+                <h1 class="text-4xl tracking-tight font-extrabold text-white sm:text-5xl md:text-6xl lg:text-6xl">
+                    <span class="block text-blue-500 mb-2 text-xl font-semibold tracking-wide uppercase">AI/ML Engineer</span>
+                    <span class="block">Manish Raj Osti</span>
+                </h1>
+                <p class="mt-6 text-lg text-slate-400">
+                    Bridging the gap between research and production. I specialize in 
+                    <span class="text-blue-400">Scientific Machine Learning (SciML)</span>, 
+                    <span class="text-blue-400">Computer Vision</span>, and building scalable 
+                    <span class="text-blue-400">MLOps</span> pipelines for industrial systems.
+                </p>
+                <div class="mt-8 flex gap-4 sm:justify-center lg:justify-start">
+                    <a href="mailto:manishrajostil@gmail.com" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-blue-600 hover:bg-blue-700 transition-all">
+                        <i data-lucide="mail" class="w-5 h-5 mr-2"></i> Contact Me
+                    </a>
+                    <a href="https://github.com/manishrajosti" target="_blank" class="inline-flex items-center px-6 py-3 border border-slate-700 text-base font-medium rounded-md text-slate-300 bg-slate-800 hover:bg-slate-700 transition-all">
+                        <i data-lucide="github" class="w-5 h-5 mr-2"></i> GitHub
+                    </a>
+                    <a href="https://linkedin.com/in/mrosti" target="_blank" class="inline-flex items-center px-3 py-3 border border-slate-700 text-base font-medium rounded-md text-slate-300 bg-slate-800 hover:bg-slate-700 transition-all">
+                        <i data-lucide="linkedin" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-slate-800/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-white mb-8">About Me</h2>
+            <div class="prose prose-lg prose-invert text-slate-400 max-w-none">
+                <p>
+                    I am an AI/ML Engineer and US Air Force Reservist (Pending Secret Clearance) with over 4 years of experience building industrial systems using Computer Vision, NLP, and Physics-Informed Modeling.
+                </p>
+                <p class="mt-4">
+                    My focus is on <strong>Scientific Machine Learning (SciML)</strong>, where I bridge the gap between theoretical research and real-world production. I build scalable MLOps and DevSecOps pipelines to ensure reliability. I am passionate about solving complex engineering challenges and leading technical teams to deploy reliable, high-impact AI solutions.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-white mb-12">Experience</h2>
+            <div class="space-y-12">
+
+                <!-- Job 1 -->
+                <div class="relative pl-8 border-l-2 border-slate-700">
+                    <div class="absolute -left-[9px] top-0 h-4 w-4 rounded-full bg-blue-500"></div>
+                    <div class="mb-1 text-sm text-blue-400 font-semibold">Aug 2024 - Present</div>
+                    <h3 class="text-xl font-bold text-white">Founder & Lead of Technology</h3>
+                    <div class="text-slate-400 mb-4">Neuraception | Michigan</div>
+                    <ul class="list-disc list-inside space-y-2 text-slate-400 text-sm md:text-base">
+                        <li>Building and deploying custom AI vision and NLP models for industrial automation and precision.</li>
+                        <li>Integrated custom vision models with Foundry MES systems to automate real-time defect detection.</li>
+                        <li>Executed spectral lighting studies and deployed edge-based defect detection POCs to optimize automotive processes.</li>
+                    </ul>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="relative pl-8 border-l-2 border-slate-700">
+                    <div class="absolute -left-[9px] top-0 h-4 w-4 rounded-full bg-blue-500"></div>
+                    <div class="mb-1 text-sm text-blue-400 font-semibold">July 2023 - Present</div>
+                    <h3 class="text-xl font-bold text-white">AI/ML Engineer</h3>
+                    <div class="text-slate-400 mb-4">Hemlock Semiconductor (HSC) | Hemlock, MI</div>
+                    <ul class="list-disc list-inside space-y-2 text-slate-400 text-sm md:text-base">
+                        <li>Leading R&D in Scientific Machine Learning (SciML) and physics-integrated AI for process control.</li>
+                        <li>Reduced phase transition error from ±40 to ±15 min via real-time models (Annual Impact Award).</li>
+                        <li>Improved morphological defect detection accuracy by 60% via real-time AI vision, driving significant yield improvements.</li>
+                        <li>Built the firm’s first MLOps infrastructure (Azure ML/DevOps) for reliable Edge/IoT and on-premise inference.</li>
+                        <li>Designed multi-modal fusion systems (Optical Density, GLCM, FFT) using Gaussian Processes.</li>
+                    </ul>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="relative pl-8 border-l-2 border-slate-700">
+                    <div class="absolute -left-[9px] top-0 h-4 w-4 rounded-full bg-slate-600"></div>
+                    <div class="mb-1 text-sm text-slate-500 font-semibold">Aug 2024 - July 2025</div>
+                    <h3 class="text-xl font-bold text-white">Adjunct Faculty, Dept. of Computer Science</h3>
+                    <div class="text-slate-400 mb-4">Saginaw Valley State University | Saginaw, MI</div>
+                    <p class="text-slate-400 text-sm md:text-base">
+                        Instructed Java and Business IT foundations while leading AI/ML workshops and the Google Developer Student Club. Mentoring the next generation of developers.
+                    </p>
+                </div>
+
+                <!-- Job 4 -->
+                <div class="relative pl-8 border-l-2 border-slate-700">
+                    <div class="absolute -left-[9px] top-0 h-4 w-4 rounded-full bg-slate-600"></div>
+                    <div class="mb-1 text-sm text-slate-500 font-semibold">Dec 2023 - April 2024</div>
+                    <h3 class="text-xl font-bold text-white">Graduate AI Researcher</h3>
+                    <div class="text-slate-400 mb-4">Georgia Institute of Technology (GT) | Atlanta, GA</div>
+                    <p class="text-slate-400 text-sm md:text-base">
+                        Investigated Chain/Tree of Thoughts in LLMs (Llama 2, GPT-4) to optimize model robustness and stochastic performance.
+                    </p>
+                </div>
+
+                <!-- Job 5 -->
+                <div class="relative pl-8 border-l-2 border-slate-700">
+                    <div class="absolute -left-[9px] top-0 h-4 w-4 rounded-full bg-slate-600"></div>
+                    <div class="mb-1 text-sm text-slate-500 font-semibold">Jan 2022 - June 2023</div>
+                    <h3 class="text-xl font-bold text-white">Analytics Analyst</h3>
+                    <div class="text-slate-400 mb-4">Hemlock Semiconductor (HSC) | Hemlock, MI</div>
+                    <ul class="list-disc list-inside space-y-2 text-slate-400 text-sm md:text-base">
+                        <li>Led model cutover to optimize startups, cutting investigation hours by ~90% and streamlining resource allocation.</li>
+                        <li>Reduced inspection time from 5 hrs to <5 mins by automating Epitaxial nanoparticle detection via EfficientDet.</li>
+                        <li>Deployed a safety web app leveraging LLM embeddings (Snowflake, mxbai).</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Research & Projects Section -->
+    <section id="projects" class="py-16 bg-slate-800/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-white mb-12">Research & Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- WSSL -->
+                <div class="bg-slate-900 rounded-xl p-6 border border-slate-700 hover:border-blue-500 transition-all group flex flex-col">
+                    <div class="flex items-center justify-between mb-4">
+                        <i data-lucide="share-2" class="text-blue-500 w-8 h-8"></i>
+                        <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">2023 IEEE ICPADS</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors">Weighted Sampled Split Learning (WSSL)</h3>
+                    <p class="mt-3 text-slate-400 text-sm flex-grow">
+                        Designed a privacy-preserving distributed ML framework. Achieved 82.63% accuracy by tactically selecting influential clients, surpassing centralized baselines by 17%.
+                    </p>
+                </div>
+
+                <!-- CSI Spectrum -->
+                <div class="bg-slate-900 rounded-xl p-6 border border-slate-700 hover:border-blue-500 transition-all group flex flex-col">
+                    <div class="flex items-center justify-between mb-4">
+                        <i data-lucide="wifi" class="text-blue-500 w-8 h-8"></i>
+                        <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">ITNG 2022</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors">CSI Spectrum Gap Filling</h3>
+                    <p class="mt-3 text-slate-400 text-sm flex-grow">
+                        Developed <strong>CSIFill</strong>, a shallow neural network estimating Channel State Information for up to 7.5 MHz bandwidth, enabling automated channel switching for optimal rates.
+                    </p>
+                </div>
+
+                 <!-- NASA Rover -->
+                 <div class="bg-slate-900 rounded-xl p-6 border border-slate-700 hover:border-blue-500 transition-all group flex flex-col">
+                    <div class="flex items-center justify-between mb-4">
+                        <i data-lucide="bot" class="text-blue-500 w-8 h-8"></i>
+                        <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Robotics Lead</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors">NASA Rover Lunabotics</h3>
+                    <p class="mt-3 text-slate-400 text-sm flex-grow">
+                        Integrated SLAM with Extended Kalman Filters and custom deep learning models for autonomous navigation and mapping in unstructured terrains.
+                    </p>
+                </div>
+
+                <!-- Efficient LLM -->
+                <div class="bg-slate-900 rounded-xl p-6 border border-slate-700 hover:border-blue-500 transition-all group flex flex-col">
+                    <div class="flex items-center justify-between mb-4">
+                        <i data-lucide="brain-circuit" class="text-blue-500 w-8 h-8"></i>
+                        <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Arxiv</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors">Efficient LLM Distillation</h3>
+                    <p class="mt-3 text-slate-400 text-sm flex-grow">
+                        Adapted OPT models (125M–2.7B) to low-resource tasks via context distillation, achieving ~70% accuracy with 4x lower compute than in-context learning.
+                    </p>
+                </div>
+
+                 <!-- CovidMis20 -->
+                 <div class="bg-slate-900 rounded-xl p-6 border border-slate-700 hover:border-blue-500 transition-all group flex flex-col">
+                    <div class="flex items-center justify-between mb-4">
+                        <i data-lucide="shield-alert" class="text-blue-500 w-8 h-8"></i>
+                        <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Springer / IHCI</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors">CovidMis20: Misinformation</h3>
+                    <p class="mt-3 text-slate-400 text-sm flex-grow">
+                        Developed an ensemble CNN+Bi-GRU model achieving 92.23% accuracy on 1.37M tweets to detect and filter pandemic-related misinformation.
+                    </p>
+                </div>
+
+                <!-- Anti-Spoofing -->
+                <div class="bg-slate-900 rounded-xl p-6 border border-slate-700 hover:border-blue-500 transition-all group flex flex-col">
+                    <div class="flex items-center justify-between mb-4">
+                        <i data-lucide="lock" class="text-blue-500 w-8 h-8"></i>
+                        <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">ICWMC 2023</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-blue-400 transition-colors">Anti-Spoofing (RCSI-AS)</h3>
+                    <p class="mt-3 text-slate-400 text-sm flex-grow">
+                        Proposed a novel method achieving 99.6% spoofed packet detection accuracy by utilizing multiple angular antenna configurations at the Access Point.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-white mb-8">Education</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-white">Georgia Institute of Technology</h3>
+                    <p class="text-blue-400 font-medium">MS in Computer Science: Machine Learning</p>
+                    <p class="text-slate-400 mt-2 text-sm">Expected Dec 2027 | Atlanta, GA</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-white">Saginaw Valley State University</h3>
+                    <p class="text-blue-400 font-medium">BS in Computer Science</p>
+                    <p class="text-slate-400 mt-2 text-sm">June 2023 | Saginaw, MI</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 bg-slate-800/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-white mb-10">Technical Skills</h2>
+            
+            <div class="space-y-8">
+                <!-- Category 1 -->
+                <div>
+                    <h3 class="text-lg font-semibold text-slate-200 mb-4">Languages</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-slate-700 text-blue-300 rounded-md text-sm">Python</span>
+                        <span class="px-4 py-2 bg-slate-700 text-blue-300 rounded-md text-sm">C++</span>
+                        <span class="px-4 py-2 bg-slate-700 text-blue-300 rounded-md text-sm">Java</span>
+                        <span class="px-4 py-2 bg-slate-700 text-blue-300 rounded-md text-sm">C#</span>
+                        <span class="px-4 py-2 bg-slate-700 text-blue-300 rounded-md text-sm">SQL & No-SQL</span>
+                        <span class="px-4 py-2 bg-slate-700 text-blue-300 rounded-md text-sm">MATLAB</span>
+                    </div>
+                </div>
+
+                <!-- Category 2 -->
+                <div>
+                    <h3 class="text-lg font-semibold text-slate-200 mb-4">Tools & Frameworks</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-slate-700 text-green-300 rounded-md text-sm">PyTorch</span>
+                        <span class="px-4 py-2 bg-slate-700 text-green-300 rounded-md text-sm">TensorFlow & Keras</span>
+                        <span class="px-4 py-2 bg-slate-700 text-green-300 rounded-md text-sm">Scikit-Learn</span>
+                        <span class="px-4 py-2 bg-slate-700 text-green-300 rounded-md text-sm">OpenCV</span>
+                        <span class="px-4 py-2 bg-slate-700 text-green-300 rounded-md text-sm">Hugging Face</span>
+                        <span class="px-4 py-2 bg-slate-700 text-green-300 rounded-md text-sm">Azure (DevOps/ML)</span>
+                        <span class="px-4 py-2 bg-slate-700 text-green-300 rounded-md text-sm">Pandas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 border-t border-slate-800 py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <p class="text-slate-500 text-sm">© 2026 Manish Raj Osti. All rights reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="https://linkedin.com/in/mrosti" class="text-slate-500 hover:text-white transition-colors">
+                    <span class="sr-only">LinkedIn</span>
+                    <i data-lucide="linkedin" class="w-5 h-5"></i>
+                </a>
+                <a href="https://github.com/manishrajosti" class="text-slate-500 hover:text-white transition-colors">
+                    <span class="sr-only">GitHub</span>
+                    <i data-lucide="github" class="w-5 h-5"></i>
+                </a>
+                <a href="mailto:manishrajostil@gmail.com" class="text-slate-500 hover:text-white transition-colors">
+                    <span class="sr-only">Email</span>
+                    <i data-lucide="mail" class="w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
